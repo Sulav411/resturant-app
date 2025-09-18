@@ -1,0 +1,20 @@
+.auto-container{
+    margin-top: 10px;
+    width: 95%;
+    margin: 10px auto;
+}
+.font{
+    font-size: 20px;
+}
+.top-bar{
+    margin-top: 30px;
+}
+.order-list{
+   margin-left: 40px;
+   font-size: 20px;
+   font-weight: 600;
+}
+.customer{
+    margin-top: 30px;
+    padding-right: 100px;
+}
